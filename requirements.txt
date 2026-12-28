@@ -1,0 +1,8 @@
+streamlit>=1.36.0
+pillow>=10.0.0
+pandas>=2.0.0
+google-genai>=1.0.0
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+pytest>=8.0.0
+click>=8.1.0
